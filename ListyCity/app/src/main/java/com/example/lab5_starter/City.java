@@ -9,6 +9,7 @@ public class City implements Serializable {
     private String name;
     private String province;
 
+    public City() {}
     // constructor
     public City(String name, String province) {
         this.name = name;
